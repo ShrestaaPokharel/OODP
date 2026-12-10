@@ -1,16 +1,33 @@
+package workshop;
 
-public class qno2 {
+class Person {
 
-    public static void main(String[] args) {
-
-        int a = 45;
-        int b = 32;
-
-        int difference = a - b;
-        int product = a * b;
-
-        System.out.println("Difference = " + difference);
-        System.out.println("Product = " + product);
+    void displayInfo() {
+        System.out.println("This is a Person.");
     }
 }
 
+class Employee extends Person {
+
+    void displayRole() {
+        System.out.println("Role: Employee");
+    }
+}
+
+class Manager extends Employee {
+
+    void displayDepartment() {
+        System.out.println("Department: Management");
+    }
+}
+
+public class qno2 {
+    public static void main(String[] args) {
+
+        Manager m = new Manager();
+
+        m.displayInfo();
+        m.displayRole();
+        m.displayDepartment();
+    }
+}

@@ -1,19 +1,23 @@
+package workshop;
 
-import java.util.Scanner;
+interface Runnable {
 
-public class qno9 {
-    public static void main(String[] args) {
+    void run();
+}
 
-        Scanner sc = new Scanner(System.in);
+class Car2 implements Runnable {
 
-        System.out.print("Enter the radius of the circle: ");
-        double radius = sc.nextDouble();
-
-        double area = Math.PI * radius * radius;
-
-        System.out.println("Area of circle = " + area);
-
-        sc.close();
+    public void run() {
+        System.out.println("Car is running.");
     }
 }
 
+public class qno9 {
+
+    public static void main(String[] args) {
+
+        Car2 c = new Car2();
+
+        c.run();
+    }
+}

@@ -1,18 +1,18 @@
-
-import java.util.Scanner;
-	public class qno5 {
-    public static void main(String[] args) {
-
-        Scanner sc = new Scanner(System.in);
-
-        System.out.print("Enter the length of one side: ");
-        double side = sc.nextDouble();
-
-        double area = side * side;
-
-        System.out.println("Area of square = " + area);
-
-        sc.close();
-    }
+package workshop;
+class Animal1{
+	Animal1(){
+		System.out.println("Animal Created");
 	}
+}
+class Dog1 extends Animal1{
+	Dog1(){
+		super();
+		System.out.println("Dog Created");
+		}
+}
 
+public class qno5 {
+	public static void main(String[] args) {
+		Dog1 D = new Dog1();
+	}
+}

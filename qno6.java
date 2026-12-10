@@ -1,21 +1,20 @@
+package workshop;
+class Vechicle{
+	void Start() {
+		System.out.println("Vechile is starting");
+	}
 
-
-import java.util.Scanner;
-
-public class qno6 {
-    public static void main(String[] args) {
-
-        Scanner sc = new Scanner(System.in);
-
-        System.out.print("Enter temperature in Celsius: ");
-        double celsius = sc.nextDouble();
-
-        double fahrenheit = (celsius * 9 / 5) + 32;
-
-        System.out.println("Temperature in Fahrenheit = " + fahrenheit);
-
-        sc.close();
-    }
+class Car extends Vechicle{
+	void start() {
+		super.start();
+		System.out.println("vechicle is starting");
+		}
+	}
 }
-
-
+public class qno6 {
+	public static void main(String[] args) {
+		Car C = new Car();
+		C.start();
+				
+	}
+}

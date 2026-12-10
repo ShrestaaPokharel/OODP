@@ -1,27 +1,31 @@
+package workshop;
 
-class Book {
-    String title;
-    String author;
-    int year;
+interface Readable {
+    void read();
+}
 
-    Book(String title, String author, int year) {
-        this.title = title;
-        this.author = author;
-        this.year = year;
+interface Writable {
+    void write();
+}
+
+class Book implements Readable, Writable {
+
+    public void read() {
+        System.out.println("Reading a book.");
     }
 
-    @Override
-    public String toString() {
-        return "Title: " + title + ", Author: " + author + ", Year: " + year;
+    public void write() {
+        System.out.println("Writing in a book.");
     }
 }
 
 public class qno11 {
+
     public static void main(String[] args) {
 
-        Book book = new Book("Java Programming", "James Gosling", 1995);
+        Book b = new Book();
 
-        System.out.println(book);
+        b.read();
+        b.write();
     }
 }
-

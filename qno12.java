@@ -1,27 +1,35 @@
+package workshop;
 
-class Rectangle {
-    double width;
-    double height;
+interface A {
 
-    // Constructor
-    Rectangle(double width, double height) {
-        this.width = width;
-        this.height = height;
+    default void show() {
+        System.out.println("This is interface A.");
     }
+}
 
-    // Override toString() method
-    @Override
-    public String toString() {
-        return "Rectangle Width: " + width + ", Height: " + height;
+interface B {
+
+    default void show() {
+        System.out.println("This is interface B.");
+    }
+}
+
+class C implements A, B {
+
+    public void show() {
+        A.super.show();
+        B.super.show();
+
+        System.out.println("This is class C.");
     }
 }
 
 public class qno12 {
+
     public static void main(String[] args) {
 
-        Rectangle rect = new Rectangle(10.5, 5.5);
+        C obj = new C();
 
-        System.out.println(rect);
+        obj.show();
     }
 }
-

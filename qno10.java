@@ -1,22 +1,30 @@
+package workshop;
 
-import java.util.Scanner;
+interface Swimable {
+    void swim();
+}
+interface Flyable {
+    void fly();
+}
 
-public class qno10 {
-    public static void main(String[] args) {
+class Duck implements Swimable, Flyable {
 
-        Scanner sc = new Scanner(System.in);
+    public void swim() {
+        System.out.println("Duck is swimming.");
+    }
 
-        System.out.print("Enter quantity of items: ");
-        int quantity = sc.nextInt();
-
-        System.out.print("Enter price per item: ");
-        double price = sc.nextDouble();
-
-        double totalCost = quantity * price;
-
-        System.out.println("Total cost = " + totalCost);
-
-        sc.close();
+    public void fly() {
+        System.out.println("Duck is flying.");
     }
 }
 
+public class qno10 {
+
+    public static void main(String[] args) {
+
+        Duck d = new Duck();
+
+        d.swim();
+        d.fly();
+    }
+}

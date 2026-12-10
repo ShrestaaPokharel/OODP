@@ -1,26 +1,39 @@
+package workshop;
 
+abstract class Shape {
+    
+    abstract void area();
+}
 
-import java.util.Scanner;
+class Circle extends Shape {
+    
+    double radius = 5;
 
-public class qno7 {
-    public static void main(String[] args) {
-
-        Scanner sc = new Scanner(System.in);
-
-        System.out.print("Enter principal amount: ");
-        double principal = sc.nextDouble();
-
-        System.out.print("Enter rate of interest: ");
-        double rate = sc.nextDouble();
-
-        System.out.print("Enter time period (in years): ");
-        double time = sc.nextDouble();
-
-        double interest = (principal * rate * time) / 100;
-
-        System.out.println("Simple Interest = " + interest);
-
-        sc.close();
+    void area() {
+        double result = 3.14 * radius * radius;
+        System.out.println("Area of Circle: " + result);
     }
 }
 
+class Rectangle extends Shape {
+    
+    double length = 10;
+    double breadth = 5;
+
+    void area() {
+        double result = length * breadth;
+        System.out.println("Area of Rectangle: " + result);
+    }
+}
+
+public class qno7 {
+
+    public static void main(String[] args) {
+        
+        Circle c = new Circle();
+        Rectangle r = new Rectangle();
+
+        c.area();
+        r.area();
+    }
+}
