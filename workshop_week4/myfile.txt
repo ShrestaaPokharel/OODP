@@ -1,0 +1,4 @@
+Hello, my name is Shrestaa.
+I am learning Java programming.
+This file is created to practice file handling.
+Java allows us to read and write text files.

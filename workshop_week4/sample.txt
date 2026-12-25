@@ -1,0 +1,3 @@
+Welcome to Java Programming.
+This is my first text file.
+Learning exception handling.
